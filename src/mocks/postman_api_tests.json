@@ -1,0 +1,180 @@
+{
+  "info": {
+    "_postman_id": "4ea6a0da-5c0a-400c-bc03-63a3403142c6",
+    "name": "API Tests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "4736001"
+  },
+  "item": [
+    {
+      "name": "Transactions Upload Success",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "multipart/form-data",
+            "type": "text",
+            "id": 8,
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "file",
+              "type": "text",
+              "id": 0
+            },
+            {
+              "key": "file",
+              "type": "file",
+              "id": 1,
+              "fileUploadError": "",
+              "src": [
+                "c:\\Users\\Alasdair\\Downloads\\MableBackEndCodeTest\\src\\mocks\\transactions.csv"
+              ]
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/upload-transactions",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "upload-transactions"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Balances Upload Success",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "multipart/form-data",
+            "type": "text",
+            "id": 8,
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "file",
+              "type": "text",
+              "id": 4
+            },
+            {
+              "key": "file",
+              "type": "file",
+              "id": 5,
+              "fileUploadError": "",
+              "src": [
+                "c:\\Users\\Alasdair\\Downloads\\MableBackEndCodeTest\\src\\mocks\\account_balances.csv"
+              ]
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/upload-account-balances",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "upload-account-balances"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Transactions Upload Missing File",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "multipart/form-data",
+            "type": "text",
+            "id": 8,
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "file",
+              "type": "text",
+              "id": 0
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/upload-transactions",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "upload-transactions"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Balances Upload Missing File",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "multipart/form-data",
+            "type": "text",
+            "id": 8,
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "file",
+              "type": "text",
+              "id": 0
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/upload-account-balances",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "upload-account-balances"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
